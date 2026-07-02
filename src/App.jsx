@@ -19,8 +19,8 @@ function App(){
     return <>
       <h3>串接後端資料並顯示</h3>
       <div>
-        {data.map(function(product, index){
-          return <div key={index}>{product.name} - {product.price}</div>;
+        {data.map(function(product){
+          return <div key={product.number}>{product.name} - {product.price}</div>;
         })}
       </div>
     </>;
