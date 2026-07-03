@@ -6,5 +6,7 @@ import App from "./App.jsx";
 // 繪製 React 組件到網頁上 ( 根節點 )
 const rootElement=document.querySelector("#root");
 createRoot(rootElement).render(
-  <App></App>
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
 );
